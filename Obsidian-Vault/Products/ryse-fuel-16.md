@@ -21,13 +21,14 @@ Unit: can · Size: 16 oz
 
 | Product | Retailer | Pack | Final $ | $/unit | $/oz | vs ref | Tier | Code | Ends | Link |
 |---|---|---|---|---|---|---|---|---|---|---|
-| RYSE Fuel 16oz | The Vitamin Shoppe | 1× 12 | $8.11 | $0.68 | $0.04 | 25% | 🚨 STEAL ⚠️ UNVERIFIED |  |  | [Open deal](https://www.vitaminshoppe.com/p/ryse-fuel-200-mg-kool-aid-tropical-punch-12-drink-s/rys0031) |
-| RYSE Fuel 16oz | The Vitamin Shoppe | 1× 12 | $26.09 | $2.17 | $0.14 | 84% | ❌ SKIP |  |  | [Open deal](https://www.vitaminshoppe.com/c/black-friday-deals/food-drinks/drinks/energy-drinks) |
+| RYSE Fuel 16oz | GNC | 2× 12 | $46.19 | $1.92 | $0.12 | 74% | ❌ SKIP |  | 2026-12-07 | [Open deal](https://www.gnc.com/energy-drinks/556494.html) |
+| RYSE Fuel 16oz | GNC | 2× 12 | $46.19 | $1.92 | $0.12 | 74% | ❌ SKIP |  |  | [Open deal](https://www.gnc.com/food-drink/drinks/) |
 
 ## Price ledger
 
 | Date | Best $/unit | Tier | Retailer |
 |---|---|---|---|
+| 2026-12-04 | $1.92 | ❌ SKIP | GNC |
 | 2026-11-24 | $2.17 | ❌ SKIP | The Vitamin Shoppe |
 | 2026-11-23 | $2.17 | ❌ SKIP | The Vitamin Shoppe |
 | 2026-11-22 | $2.17 | ❌ SKIP | The Vitamin Shoppe |

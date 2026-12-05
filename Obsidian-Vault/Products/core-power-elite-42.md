@@ -17,12 +17,6 @@ tags: [deal-radar, product]
 
 Unit: bottle · Size: 14 oz · Protein: 42g
 
-## Current offers
-
-| Product | Retailer | Pack | Final $ | $/unit | $/10g protein | vs ref | Tier | Code | Ends | Link |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Fairlife Core Power Elite 42g | Ralphs | 1× 1 | $5.49 | $5.49 | $1.31 | 82% | ✅ SOLID 🏆 |  |  | [Open deal](https://www.ralphs.com/q/fairlife+core+power) |
-
 ## Price ledger
 
 | Date | Best $/unit | Tier | Retailer |

@@ -4,7 +4,7 @@ category: energy
 display_name: "Bucked Up Energy 16oz"
 ref_unit_price: 2.5
 ref_source: "seed"
-all_time_low: 2.53
+all_time_low: 2.24
 all_time_low_retailer: "The Vitamin Shoppe"
 protein_g: 0
 unit_size_oz: 16
@@ -21,13 +21,13 @@ Unit: can · Size: 16 oz
 
 | Product | Retailer | Pack | Final $ | $/unit | $/oz | vs ref | Tier | Code | Ends | Link |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Bucked Up Energy 16oz | The Vitamin Shoppe | 1× 12 | $30.34 | $2.53 | $0.16 | 99% | ❌ SKIP |  |  | [Open deal](https://www.vitaminshoppe.com/c/black-friday-deals/food-drinks/drinks/energy-drinks) |
-| Bucked Up Energy 16oz | The Vitamin Shoppe | 1× 12 | $30.34 | $2.53 | $0.16 | 99% | ❌ SKIP |  |  | [Open deal](https://www.vitaminshoppe.com/p/bucked-up-energy-rtd-erica-rocket-pop-12-drinks/dls0023) |
+| Bucked Up Energy 16oz | The Vitamin Shoppe | 2× 12 | $53.69 | $2.24 | $0.14 | 88% | ❌ SKIP 🏆 |  |  | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
 
 ## Price ledger
 
 | Date | Best $/unit | Tier | Retailer |
 |---|---|---|---|
+| 2026-12-04 | $2.24 | ❌ SKIP | The Vitamin Shoppe |
 | 2026-11-24 | $2.53 | ❌ SKIP | The Vitamin Shoppe |
 | 2026-11-23 | $2.53 | ❌ SKIP | The Vitamin Shoppe |
 | 2026-11-22 | $2.53 | ❌ SKIP | The Vitamin Shoppe |

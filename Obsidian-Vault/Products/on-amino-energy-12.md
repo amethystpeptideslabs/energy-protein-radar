@@ -21,12 +21,13 @@ Unit: can · Size: 12 oz
 
 | Product | Retailer | Pack | Final $ | $/unit | $/oz | vs ref | Tier | Code | Ends | Link |
 |---|---|---|---|---|---|---|---|---|---|---|
-| ON Amino Energy Sparkling 12oz | Sam's Club | 1× 12 | $20.48 | $1.71 | $0.14 | 100% | ❌ SKIP |  |  | [Open deal](https://www.samsclub.com/ip/Optimum-Nutrition-Essential-Amino-Energy-Electrolytes-Sparkling-Hydration-Drink-Blueberry-Lemonade-12-ct/13567466352) |
+| ON Amino Energy Sparkling 12oz | The Vitamin Shoppe | 2× 12 | $46.19 | $1.92 | $0.16 | 113% | ❌ SKIP |  |  | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
 
 ## Price ledger
 
 | Date | Best $/unit | Tier | Retailer |
 |---|---|---|---|
+| 2026-12-04 | $1.92 | ❌ SKIP | The Vitamin Shoppe |
 | 2026-11-24 | $1.71 | ❌ SKIP | Sam's Club |
 | 2026-11-22 | $2.17 | ❌ SKIP | The Vitamin Shoppe |
 | 2026-11-21 | $1.71 | ❌ SKIP | Sam's Club |

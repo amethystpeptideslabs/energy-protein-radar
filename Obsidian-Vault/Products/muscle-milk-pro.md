@@ -21,12 +21,13 @@ Unit: bottle · Size: 11 oz · Protein: 33g
 
 | Product | Retailer | Pack | Final $ | $/unit | $/10g protein | vs ref | Tier | Code | Ends | Link |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Muscle Milk Pro Series | Walmart | 1× 12 | $26.98 | $2.25 | $0.68 | 100% | ❌ SKIP |  |  | [Open deal](https://www.walmart.com/ip/19278515005) |
+| Muscle Milk Pro Series | Walmart | 1× 12 | $26.98 | $2.25 | $0.68 | 100% | ❌ SKIP |  |  | [Open deal](https://www.walmart.com/ip/seort/19278515005) |
 
 ## Price ledger
 
 | Date | Best $/unit | Tier | Retailer |
 |---|---|---|---|
+| 2026-12-04 | $2.25 | ❌ SKIP | Walmart |
 | 2026-11-24 | $2.25 | ❌ SKIP | Walmart |
 | 2026-11-23 | $2.25 | ❌ SKIP | Walmart |
 | 2026-11-22 | $2.25 | ❌ SKIP | Walmart |

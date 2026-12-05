@@ -17,16 +17,6 @@ tags: [deal-radar, product]
 
 Unit: bar · Size: 2.12 oz · Protein: 21g
 
-## Current offers
-
-| Product | Retailer | Pack | Final $ | $/unit | $/10g protein | vs ref | Tier | Code | Ends | Link |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Quest Protein Bar | GNC | 2× 12 | $52.49 | $2.19 | $1.04 | 90% | ❌ SKIP |  |  | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
-| Quest Protein Bar | Target | 1× 12 | $26.49 | $2.21 | $1.05 | 91% | ❌ SKIP |  |  | [Open deal](https://www.target.com/p/quest-nutrition-protein-bars-chocolate-peanut-butter-12ct/-/A-53111624) |
-| Quest Protein Bar | Walmart | 1× 12 | $28.46 | $2.37 | $1.13 | 98% | ❌ SKIP |  |  | [Open deal](https://www.walmart.com/ip/109252837) |
-| Quest Protein Bar | The Vitamin Shoppe | 2× 12 | $59.99 | $2.50 | $1.19 | 103% | ❌ SKIP |  |  | [Open deal](https://www.vitaminshoppe.com/sv/sale/food-drinks/foods/bars/shop-by-deal/buy-one-get-one-50-off) |
-| Quest Protein Bar | Target | 1× 12 | $51.49 | $4.29 | $2.04 | 177% | ❌ SKIP |  |  | [Open deal](https://www.target.com/p/quest-double-chocolate-chunk-protein-bar-case-of-12-2-12-oz/-/A-91987524) |
-
 ## Price ledger
 
 | Date | Best $/unit | Tier | Retailer |

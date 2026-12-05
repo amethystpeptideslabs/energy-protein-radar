@@ -22,13 +22,13 @@ Unit: can · Size: 16 oz
 | Product | Retailer | Pack | Final $ | $/unit | $/oz | vs ref | Tier | Code | Ends | Link |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Celsius Essentials 16oz | Walmart | 1× 12 | $16.34 | $1.36 | $0.09 | 52% | 🔥 HOT |  |  | [Open deal](https://www.walmart.com/ip/seort/5066049697) |
-| Celsius Essentials 16oz | Walmart | 1× 12 | $16.34 | $1.36 | $0.09 | 52% | 🔥 HOT |  |  | [Open deal](https://www.walmart.com/c/kp/celsius-case) |
-| Celsius Essentials 16oz | The Vitamin Shoppe | 1× 12 | $26.09 | $2.17 | $0.14 | 85% | ❌ SKIP |  |  | [Open deal](https://www.vitaminshoppe.com/c/black-friday-deals/food-drinks/drinks/energy-drinks) |
+| Celsius Essentials 16oz | The Vitamin Shoppe | 2× 12 | $46.19 | $1.92 | $0.12 | 75% | ❌ SKIP |  |  | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
 
 ## Price ledger
 
 | Date | Best $/unit | Tier | Retailer |
 |---|---|---|---|
+| 2026-12-04 | $1.36 | 🔥 HOT | Walmart |
 | 2026-11-24 | $1.36 | 🔥 HOT | Walmart |
 | 2026-11-23 | $1.36 | 🔥 HOT | Walmart |
 | 2026-11-22 | $1.36 | 🔥 HOT | Walmart |

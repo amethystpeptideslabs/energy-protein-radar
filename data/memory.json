@@ -16,11 +16,11 @@
     "code": null
    },
    "last_best": {
-    "unit_price": 1.93,
+    "unit_price": 2.55,
     "tier": "SKIP",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
-   "trend_30d": "down"
+   "trend_30d": "flat"
   },
   "3d-energy-16": {
    "ref_unit_price": 2.5,
@@ -57,9 +57,9 @@
     "code": null
    },
    "last_best": {
-    "unit_price": 2.53,
+    "unit_price": 2.24,
     "tier": "SKIP",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "down"
   },
@@ -77,9 +77,9 @@
     "code": null
    },
    "last_best": {
-    "unit_price": 1.99,
+    "unit_price": 1.92,
     "tier": "SKIP",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "up"
   },
@@ -99,7 +99,7 @@
    "last_best": {
     "unit_price": 1.36,
     "tier": "HOT",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "down"
   },
@@ -117,9 +117,9 @@
     "code": null
    },
    "last_best": {
-    "unit_price": 1.72,
+    "unit_price": 1.61,
     "tier": "SKIP",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "up"
   },
@@ -162,11 +162,11 @@
     "code": null
    },
    "last_best": {
-    "unit_price": 1.37,
-    "tier": "STEAL",
-    "date": "2026-11-24"
+    "unit_price": 2.5,
+    "tier": "SKIP",
+    "date": "2026-12-04"
    },
-   "trend_30d": "down"
+   "trend_30d": "up"
   },
   "barebells": {
    "ref_unit_price": 2.5,
@@ -187,11 +187,11 @@
     "code": null
    },
    "last_best": {
-    "unit_price": 1.73,
-    "tier": "STEAL",
-    "date": "2026-11-24"
+    "unit_price": 2.58,
+    "tier": "SKIP",
+    "date": "2026-12-04"
    },
-   "trend_30d": "down"
+   "trend_30d": "flat"
   },
   "magic-spoon-pastry": {
    "ref_unit_price": 2.44,
@@ -264,7 +264,7 @@
    "last_best": {
     "unit_price": 2.5,
     "tier": "HOT",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "down"
   },
@@ -362,11 +362,11 @@
     "code": null
    },
    "last_best": {
-    "unit_price": 2.16,
+    "unit_price": 2.25,
     "tier": "SKIP",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
-   "trend_30d": "flat"
+   "trend_30d": "up"
   },
   "raw-protein-rtd": {
    "ref_unit_price": 4.17,
@@ -425,7 +425,7 @@
    "last_best": {
     "unit_price": 3.77,
     "tier": "HOT",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "down"
   },
@@ -450,7 +450,7 @@
    "last_best": {
     "unit_price": 3.49,
     "tier": "SKIP",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "flat"
   },
@@ -530,7 +530,7 @@
    "last_best": {
     "unit_price": 2.25,
     "tier": "SKIP",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "flat"
   },
@@ -584,7 +584,7 @@
    "last_best": {
     "unit_price": 1.83,
     "tier": "SOLID",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "flat"
   },
@@ -619,7 +619,7 @@
    "last_best": {
     "unit_price": 2.58,
     "tier": "SKIP",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "down",
    "cal_attempted": "2026-11-16"
@@ -659,9 +659,9 @@
     "code": null
    },
    "last_best": {
-    "unit_price": 1.92,
+    "unit_price": 2.55,
     "tier": "SKIP",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "up",
    "cal_attempted": "2026-11-16"
@@ -701,9 +701,9 @@
     "code": null
    },
    "last_best": {
-    "unit_price": 1.71,
+    "unit_price": 1.72,
     "tier": "SKIP",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "flat",
    "cal_attempted": "2026-11-16"
@@ -743,9 +743,9 @@
     "code": null
    },
    "last_best": {
-    "unit_price": 2.17,
+    "unit_price": 1.92,
     "tier": "SKIP",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "down",
    "cal_attempted": "2026-11-16"
@@ -757,16 +757,16 @@
    "protein_verified": null,
    "size_verified": null,
    "all_time_low": {
-    "unit_price": 2.53,
+    "unit_price": 2.24,
     "retailer": "The Vitamin Shoppe",
-    "date": "2026-11-17",
-    "url": "https://www.vitaminshoppe.com/p/bucked-up-energy-rtd-erica-rocket-pop-12-drinks/dls0023?store=913",
+    "date": "2026-12-04",
+    "url": "https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off",
     "code": null
    },
    "last_best": {
-    "unit_price": 2.53,
+    "unit_price": 2.24,
     "tier": "SKIP",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "flat",
    "cal_attempted": "2026-11-17"
@@ -785,9 +785,9 @@
     "code": null
    },
    "last_best": {
-    "unit_price": 1.71,
+    "unit_price": 1.92,
     "tier": "SKIP",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "up",
    "cal_attempted": "2026-11-16"
@@ -1149,7 +1149,7 @@
    "last_best": {
     "unit_price": 2.6,
     "tier": "HOT",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "down",
    "cal_attempted": "2026-11-16"
@@ -1316,7 +1316,7 @@
    "last_best": {
     "unit_price": 1.46,
     "tier": "STEAL",
-    "date": "2026-11-24"
+    "date": "2026-12-04"
    },
    "trend_30d": "flat",
    "cal_attempted": "2026-11-20"
@@ -1347,181 +1347,6 @@
  ],
  "active_codes": [],
  "alerts_sent": [
-  {
-   "fingerprint": "bum-energy-12|costco|0.77|",
-   "sent_at": "2026-11-16T09:25:29-08:00",
-   "priority": 4
-  },
-  {
-   "fingerprint": "quest-shake|target|2.22|",
-   "sent_at": "2026-11-16T09:25:29-08:00",
-   "priority": 4
-  },
-  {
-   "fingerprint": "legendary-donuts|target|1.87|",
-   "sent_at": "2026-11-16T09:25:29-08:00",
-   "priority": 3
-  },
-  {
-   "fingerprint": "built-puff|sams-club|1.54|",
-   "sent_at": "2026-11-16T09:25:29-08:00",
-   "priority": 3
-  },
-  {
-   "fingerprint": "raw-protein-rtd|vitamin-shoppe|2.66|",
-   "sent_at": "2026-11-16T09:25:29-08:00",
-   "priority": 3
-  },
-  {
-   "fingerprint": "bum-energy-12|vitamin-shoppe|1.30|",
-   "sent_at": "2026-11-16T13:12:09-08:00",
-   "priority": 5
-  },
-  {
-   "fingerprint": "legendary-sweet-roll|vitamin-shoppe|1.75|",
-   "sent_at": "2026-11-16T13:12:09-08:00",
-   "priority": 4
-  },
-  {
-   "fingerprint": "celsius-original-12|amazon|1.16|",
-   "sent_at": "2026-11-16T14:27:39-08:00",
-   "priority": 5
-  },
-  {
-   "fingerprint": "built-puff|vitamin-shoppe|1.37|",
-   "sent_at": "2026-11-17T06:03:53-08:00",
-   "priority": 5
-  },
-  {
-   "fingerprint": "barebells|vitamin-shoppe|1.73|",
-   "sent_at": "2026-11-17T06:03:53-08:00",
-   "priority": 5
-  },
-  {
-   "fingerprint": "legendary-pastry|target|2.50|",
-   "sent_at": "2026-11-17T06:03:53-08:00",
-   "priority": 3
-  },
-  {
-   "fingerprint": "bum-energy-12|vitamin-shoppe|1.30|",
-   "sent_at": "2026-11-17T06:03:53-08:00",
-   "priority": 3
-  },
-  {
-   "fingerprint": "c4-energy-16|vitamin-shoppe|1.81|",
-   "sent_at": "2026-11-17T06:03:53-08:00",
-   "priority": 3
-  },
-  {
-   "fingerprint": "jocko-go-12|vitamin-shoppe|2.36|",
-   "sent_at": "2026-11-17T06:03:53-08:00",
-   "priority": 3
-  },
-  {
-   "fingerprint": "jocko-go-12|vitamin-shoppe|2.01|",
-   "sent_at": "2026-11-17T12:33:33-08:00",
-   "priority": 5
-  },
-  {
-   "fingerprint": "ghost-energy-16|vitamin-shoppe|1.93|",
-   "sent_at": "2026-11-18T05:58:19-08:00",
-   "priority": 5
-  },
-  {
-   "fingerprint": "kill-cliff-ignite-12|walmart|2.63|",
-   "sent_at": "2026-11-18T05:58:19-08:00",
-   "priority": 5
-  },
-  {
-   "fingerprint": "bang-16|walmart|4.17|",
-   "sent_at": "2026-11-18T05:58:19-08:00",
-   "priority": 3
-  },
-  {
-   "fingerprint": "core-power-elite-42|walmart|5.75|",
-   "sent_at": "2026-11-18T12:32:28-08:00",
-   "priority": 5
-  },
-  {
-   "fingerprint": "nocco-12|vitamin-shoppe|1.92|",
-   "sent_at": "2026-11-18T12:32:28-08:00",
-   "priority": 5
-  },
-  {
-   "fingerprint": "bloom-energy-12|vitamin-shoppe|1.54|",
-   "sent_at": "2026-11-19T05:59:48-08:00",
-   "priority": 5
-  },
-  {
-   "fingerprint": "alani-nu-12|vitamin-shoppe|1.05|",
-   "sent_at": "2026-11-19T12:35:11-08:00",
-   "priority": 5
-  },
-  {
-   "fingerprint": "built-puff|sams-club|1.54|",
-   "sent_at": "2026-11-19T12:35:11-08:00",
-   "priority": 4
-  },
-  {
-   "fingerprint": "built-puff|vitamin-shoppe|1.63|",
-   "sent_at": "2026-11-19T12:35:11-08:00",
-   "priority": 4
-  },
-  {
-   "fingerprint": "gnc-total-lean-25|gnc|1.46|",
-   "sent_at": "2026-11-19T15:09:52-08:00",
-   "priority": 4
-  },
-  {
-   "fingerprint": "legendary-sweet-roll|vitamin-shoppe|1.75|",
-   "sent_at": "2026-11-20T06:06:03-08:00",
-   "priority": 5
-  },
-  {
-   "fingerprint": "quest-chips|sams-club|1.70|",
-   "sent_at": "2026-11-20T06:06:03-08:00",
-   "priority": 5
-  },
-  {
-   "fingerprint": "ryse-fuel-16|gnc|1.92|",
-   "sent_at": "2026-11-20T06:06:03-08:00",
-   "priority": 3
-  },
-  {
-   "fingerprint": "ghost-energy-16|gnc|1.92|",
-   "sent_at": "2026-11-20T06:06:03-08:00",
-   "priority": 3
-  },
-  {
-   "fingerprint": "gorilla-mind-energy-16|gnc|2.24|",
-   "sent_at": "2026-11-20T06:06:03-08:00",
-   "priority": 3
-  },
-  {
-   "fingerprint": "premier-protein-30|walmart|2.34|",
-   "sent_at": "2026-11-20T06:06:03-08:00",
-   "priority": 3
-  },
-  {
-   "fingerprint": "built-puff|vitamin-shoppe|1.37|",
-   "sent_at": "2026-11-20T06:06:03-08:00",
-   "priority": 3
-  },
-  {
-   "fingerprint": "barebells|vitamin-shoppe|1.73|",
-   "sent_at": "2026-11-20T06:06:03-08:00",
-   "priority": 3
-  },
-  {
-   "fingerprint": "barebells-soft|gnc|1.94|",
-   "sent_at": "2026-11-20T12:34:17-08:00",
-   "priority": 5
-  },
-  {
-   "fingerprint": "prime-bites|gnc|2.50|",
-   "sent_at": "2026-11-20T12:34:17-08:00",
-   "priority": 5
-  },
   {
    "fingerprint": "legendary-pastry|target|2.45|",
    "sent_at": "2026-11-21T06:04:10-08:00",
@@ -1611,20 +1436,40 @@
    "fingerprint": "core-power-elite-42|ralphs|5.49|",
    "sent_at": "2026-11-24T12:38:26-08:00",
    "priority": 5
+  },
+  {
+   "fingerprint": "bucked-up-16|vitamin-shoppe|2.24|",
+   "sent_at": "2026-12-04T20:34:31-08:00",
+   "priority": 5
+  },
+  {
+   "fingerprint": "gnc-total-lean-25|gnc|1.46|",
+   "sent_at": "2026-12-04T20:34:31-08:00",
+   "priority": 4
+  },
+  {
+   "fingerprint": "gnc-total-lean-25|gnc|1.46|",
+   "sent_at": "2026-12-04T20:34:31-08:00",
+   "priority": 3
   }
  ],
  "latest_run": {
-  "date": "2026-11-24",
+  "date": "2026-12-04",
   "mode": "quick",
   "status": "ok",
   "cost_usd": 0.0,
-  "searches": 29
+  "searches": 32
  },
  "cost_ledger": {
   "2026-11": {
    "usd": 0.0,
    "runs": 22,
    "searches": 676
+  },
+  "2026-12": {
+   "usd": 0.0,
+   "runs": 1,
+   "searches": 32
   }
  },
  "budget_warning_month": null

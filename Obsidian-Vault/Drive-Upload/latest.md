@@ -1,12 +1,12 @@
 ---
-date: 2026-11-24
+date: 2026-12-04
 run_mode: quick
 status: ok
-deals: 17
+deals: 6
 tags: [deal-radar]
 ---
 
-# Deals Tue Nov 24, 2026
+# Deals Fri Dec 04, 2026
 
 📱 [Open the Deal Radar app](https://amethystpeptideslabs.github.io/energy-protein-radar/)
 
@@ -14,100 +14,91 @@ tags: [deal-radar]
 
 | Deal | Per unit | You pay | Store | Where | Tier | Link |
 |---|---|---|---|---|---|---|
-| 🥤 GNC Total Lean Shake 25 14oz (Swiss Chocolate) | $1.46/bottle | $34.99 for 24 📦 case | GNC | 📍 Local pickup | 🚨 STEAL | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
-| 🍫 Built Puff (Sour Puff Tropical Mango Burst) | $1.37/bar | $16.48 for 12 📦 case | The Vitamin Shoppe | 📍 Local pickup | 🚨 STEAL | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/protein-bars/form/bar-s) |
-| 🍫 Legendary Protein Donuts (Cinnamon Crumble) | $1.87/pack | $7.49 for 4 | Target | 📍 Local pickup | 🚨 STEAL | [Open deal](https://www.target.com/p/legendary-foods-gluten-free-and-keto-friendly-protein-donuts-cinnamon-crumble-20g-protein-8-9oz-4ct/-/A-94712220) |
-| 🍫 Barebells Protein Bar (Birthday Cake) | $1.73/bar | $1.73 for 1 | The Vitamin Shoppe | 📍 Local pickup | 🚨 STEAL | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/protein-bars/form/bar-s) |
+| 🥤 GNC Total Lean Shake 25 14oz (Swiss Chocolate) | $1.46/bottle | $34.99 for 24 📦 case | GNC | 📍 Local pickup | 🚨 STEAL | [Open deal](https://www.gnc.com/protein-drinks/GNCTotalLeanLeanShake12Pack.html) |
 | ⚡ Celsius Essentials 16oz (Sparkling Dragonberry) | $1.36/can | $16.34 for 12 📦 case | Walmart | 📍 Local pickup | 🔥 HOT | [Open deal](https://www.walmart.com/ip/seort/5066049697) |
-| 🍫 Legendary Protein Pastry (Brown Sugar Cinnamon) | $2.47/pastry | $9.87 for 4 | Walmart | 📍 Local pickup | 🔥 HOT | [Open deal](https://walmart.com/ip/seort/231926979) |
-| 🥤 Isopure Zero Carb RTD 16.9oz (32g) (Alpine Punch) | $3.77/bottle | $90.44 for 24 📦 case | The Vitamin Shoppe | 📍 Local pickup | 🔥 HOT 🏆 | [Open deal](https://www.vitaminshoppe.com/p/nature-best-isopure-isopure-rtd-zero-carb-alpine-punch-12-drinks/np-1149) |
-| 🥤 RAW Protein Shake 12oz (Chocolate Milkshake) | $3.12/bottle | $74.99 for 24 📦 case | GNC | 📍 Local pickup | 🔥 HOT | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
-| 🥤 GNC AMP Wheybolic 40 Shake 14oz (Vanilla) | $2.69/bottle | $64.49 for 24 📦 case | GNC | 📍 Local pickup | 🔥 HOT | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
-| 🍫 Prime Bites Protein Brownie (Chocolate Glazed Donut) | $2.50/brownie | $59.99 for 24 📦 case | GNC | 📍 Local pickup | 🔥 HOT | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
-| 🍫 Legendary Protein Sweet Roll (Caramel Sticky Bun) | $2.47/roll | $9.87 for 4 | Walmart | 📍 Local pickup | 🔥 HOT | [Open deal](https://www.walmart.com/ip/Legendary-Foods-Protein-Sweet-Roll-Sticky-Bun-9-2oz-4ct/16179774957) |
+| 🥤 Isopure Zero Carb RTD 16.9oz (32g) (Blue Raspberry) | $3.77/bottle | $90.44 for 24 📦 case | The Vitamin Shoppe | 📍 Local pickup | 🔥 HOT | [Open deal](https://www.vitaminshoppe.com/p/nature-best-isopure-isopure-rtd-zero-carb-blue-ras-12-drinks/np-1152) |
+| 🍫 Prime Bites Protein Brownie (Chocolate Cookie Monster) | $2.50/brownie | $59.99 for 24 📦 case | GNC | 📍 Local pickup 🔒 | 🔥 HOT | [Open deal](https://www.gnc.com/food-drink/bars/) |
 | 🍫 David Protein Bar (28g) (Chocolate Chip Cookie Dough) | $2.60/bar | $31.20 for 12 📦 case | Walmart | 📍 Local pickup | 🔥 HOT | [Open deal](https://www.walmart.com/ip/seort/15166807113) |
-| 🥤 Fairlife Core Power Elite 42g (Strawberry) | $5.49/bottle | $5.49 for 1 | Ralphs | 📍 Local pickup | ✅ SOLID 🏆 | [Open deal](https://www.ralphs.com/q/fairlife+core+power) |
-| 🍫 FITCRUNCH Bar (16g) (Variety Pack) | $1.25/bar | $22.48 for 18 📦 case | Sam's Club | 📍 Local pickup 🔒 | ✅ SOLID | [Open deal](https://www.samsclub.com/ip/Chef-Robert-Irvine-s-FITCRUNCH-High-Protein-Baked-Bars-Variety-Pack-1-62-oz-18-ct/81771902116) |
-| 🍫 Grenade Carb Killa Bar (Oreo White) | $2.92/bar | $34.99 for 12 📦 case | GNC | 📍 Local pickup | ✅ SOLID | [Open deal](https://www.gnc.com/food-drink/snacks/) |
 | 🥤 Oikos Pro Shake (Chocolate) | $1.83/bottle | $21.99 for 12 📦 case | Walmart | 📍 Local pickup | ✅ SOLID | [Open deal](https://www.walmart.com/ip/seort/16113764509) |
-| 🥤 Premier Protein Shake 30g (Café Latte) | $2.23/bottle | $26.74 for 12 📦 case | Walmart | 📍 Local pickup | ✅ SOLID | [Open deal](https://www.walmart.com/browse/health-medicine/premier-protein/976760_1166769_4270807) |
 
 ## 🎁 BOGO & sales right now
 
 | Deal | Per unit | You pay | Store | Where | Promo | Link |
 |---|---|---|---|---|---|---|
-| 🥤 GNC Total Lean Shake 25 14oz (Strawberries and Cream) | $1.62/bottle | $12.99 for 8 | GNC | 📍 Local pickup | 🎁 BOGO free (add 2) | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
-| 🍫 Legendary Protein Pastry (Strawberry) | $2.62/pastry | $52.49 for 20 | GNC | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
-| 🥤 GNC AMP Wheybolic 40 Shake 14oz (Vanilla) | $3.19/bottle | $25.49 for 8 | GNC | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
-| ⚡ Bloom Sparkling Energy 12oz (Strawberry Shortie) | $1.80/can | $43.19 for 24 📦 case | The Vitamin Shoppe | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
-| ⚡ Alani Nu Energy 12oz (Cherry Slush) | $1.92/can | $46.19 for 24 📦 case | The Vitamin Shoppe | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
-| ⚡ Alani Nu Energy 12oz (Blue Slush by Whitney Simmons) | $1.92/can | $46.19 for 24 📦 case | The Vitamin Shoppe | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://www.vitaminshoppe.com/c/save-when-you-buy-online-pick-up-in-store/food-drinks/drinks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
-| ⚡ RAW Bum Energy 12oz (Root Beer) | $2.05/can | $24.59 for 12 📦 case | The Vitamin Shoppe | 📍 Local pickup | 🏷️ Sale | [Open deal](https://www.vitaminshoppe.com/sv/sale/food-drinks/drinks/energy-drinks) |
-| ⚡ RAW Bum Energy 12oz (Root Beer) | $2.05/can | $24.59 for 12 📦 case | The Vitamin Shoppe | 📍 Local pickup | 🏷️ Sale | [Open deal](https://www.vitaminshoppe.com/p/bum-energy-root-beer-12-can-s/bum-12618) |
-| 🍫 Quest Protein Bar (Chocolate Chip Cookie Dough) | $2.19/bar | $52.49 for 24 📦 case | GNC | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
-| 🍫 Quest Protein Bar (Chocolate Chip Cookie Dough) | $2.50/bar | $59.99 for 24 📦 case | The Vitamin Shoppe | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://www.vitaminshoppe.com/sv/sale/food-drinks/foods/bars/shop-by-deal/buy-one-get-one-50-off) |
-| 🍫 Quest Protein Chips (Spicy Sweet Chili) | $2.16/bag | $34.49 for 16 | GNC | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
+| 🥤 GNC Total Lean Shake 25 14oz (Strawberries and Cream) | $1.46/bottle | $34.99 for 24 📦 case | GNC | 📍 Local pickup | 🎁 BOGO free (add 2) | [Open deal](https://www.gnc.com/food-drink/drinks/) |
+| ⚡ Celsius Original 12oz (Grape Rush) | $1.61/can | $38.69 for 24 📦 case | The Vitamin Shoppe | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
+| ⚡ Celsius Essentials 16oz (Dragonberry) | $1.92/can | $46.19 for 24 📦 case | The Vitamin Shoppe | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
+| ⚡ ON Amino Energy Sparkling 12oz (Juicy Strawberry) | $1.92/can | $46.19 for 24 📦 case | The Vitamin Shoppe | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
+| ⚡ RYSE Fuel 16oz (Shirley Temple) | $1.92/can | $46.19 for 24 📦 case | GNC | 📍 Local pickup 🔒 | 🎁 BOGO 50% (add 2) | [Open deal](https://www.gnc.com/energy-drinks/556494.html) |
+| ⚡ RYSE Fuel 16oz (Airheads White Mystery) | $1.92/can | $46.19 for 24 📦 case | GNC | 📍 Local pickup 🔒 | 🎁 BOGO 50% (add 2) | [Open deal](https://www.gnc.com/food-drink/drinks/) |
+| ⚡ RAW Bum Energy 12oz (Root Beer) | $1.92/can | $46.19 for 24 📦 case | GNC | 📍 Local pickup 🔒 | 🎁 BOGO 50% (add 2) | [Open deal](https://www.gnc.com/food-drink/drinks/) |
+| ⚡ Gorilla Mind Energy 16oz (Red Gummy Fish) | $2.24/can | $53.69 for 24 📦 case | The Vitamin Shoppe | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
+| ⚡ Bucked Up Energy 16oz (Rocket Pop) | $2.24/can | $53.69 for 24 📦 case | The Vitamin Shoppe | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
+| ⚡ Gorilla Mind Energy 16oz (Fruit Punch) | $2.24/can | $53.69 for 24 📦 case | GNC | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://www.gnc.com/energy-drinks/680365.html) |
+| ⚡ Gorilla Mind Energy 16oz (Bombsicle) | $2.24/can | $53.69 for 24 📦 case | GNC | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://gnc.com/energy-drinks/680309.html) |
+| ⚡ Gorilla Mind Energy 16oz (Blue Raspberry) | $2.24/can | $53.69 for 24 📦 case | GNC | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://gnc.com/energy-drinks/680345.html) |
+| ⚡ Gorilla Mind Energy 16oz (Root Beer) | $2.24/can | $53.69 for 24 📦 case | GNC | 📍 Local pickup | 🎁 BOGO 50% (add 2) | [Open deal](https://www.gnc.com/food-drink/drinks/) |
 
 ## 📋 All products today
 
 | Product | Best now | Pack | Store | Tier | Usual | All-time low | Link |
 |---|---|---|---|---|---|---|---|
-| ⚡ Ghost Energy 16oz | $1.93/can | $23.15 for 12 📦 | The Vitamin Shoppe | ❌ SKIP | $2.68 | $1.92 | [Open deal](https://www.vitaminshoppe.com/sv/sale/food-drinks/drinks/energy-drinks) |
-| ⚡ 3D Energy 16oz | $1.89/can | $22.69 for 12 📦 | The Vitamin Shoppe | ❌ SKIP | $2.50 | $1.89 | [Open deal](https://www.vitaminshoppe.com/c/select-drink-cases-buy-online-pick-up-in-store/protein-fitness/drinks-snacks/energy-drinks/brand/3d-energy-drinks) |
-| ⚡ Gorilla Mind Energy 16oz | $2.53/can | $30.34 for 12 📦 | The Vitamin Shoppe | ❌ SKIP | $2.92 | $2.24 | [Open deal](https://www.vitaminshoppe.com/c/black-friday-deals/food-drinks/drinks/energy-drinks) |
-| ⚡ RAW Bum Energy 12oz | $1.99/can | $23.88 for 12 📦 | Walmart | ❌ SKIP | $2.50 | $1.30 | [Open deal](https://www.walmart.com/ip/Raw-Nutrition-BUM-Energy-Drink-112-mg-Natural-Caffeine-Blue-Snow-Cone-12-fl-oz-12-Pack/5333188963) |
+| ⚡ Ghost Energy 16oz | $2.55/can | $30.59 for 12 📦 | GNC | ❌ SKIP | $2.68 | $1.92 | [Open deal](https://www.gnc.com/energy-drinks/582047.html) |
+| ⚡ 3D Energy 16oz | no offer found |  |  |  | $2.50 | $1.89 |  |
+| ⚡ Gorilla Mind Energy 16oz | $2.24/can | $53.69 for 24 📦 | The Vitamin Shoppe | ❌ SKIP | $2.92 | $2.24 | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
+| ⚡ RAW Bum Energy 12oz | $1.92/can | $46.19 for 24 📦 | GNC | ❌ SKIP | $2.50 | $1.30 | [Open deal](https://www.gnc.com/food-drink/drinks/) |
 | ⚡ Celsius Essentials 16oz | $1.36/can | $16.34 for 12 📦 | Walmart | 🔥 HOT | $2.50 | $1.36 | [Open deal](https://www.walmart.com/ip/seort/5066049697) |
-| ⚡ Celsius Original 12oz | $1.72/can | $20.58 for 12 📦 | Walmart | ❌ SKIP | $1.67 | $1.16 | [Open deal](https://www.walmart.com/ip/CELSIUS-Sparkling-Energy-Drink-Variety-Pack-12-fl-oz-12-cans/8663463376) |
+| ⚡ Celsius Original 12oz | $1.61/can | $38.69 for 24 📦 | The Vitamin Shoppe | ❌ SKIP | $1.67 | $1.16 | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
 | ⚡ Bang Energy 16oz | no offer found |  |  |  | $4.58 | $4.17 |  |
-| ⚡ 1st Phorm Energy 16oz | $2.39/can | $28.64 for 12 📦 | The Vitamin Shoppe | ❌ SKIP | $2.75 | $2.39 | [Open deal](https://www.vitaminshoppe.com/p/orange-sunrise-rtd-orange-sunrise-12-drink-s/1ph0015) |
-| ⚡ Alani Nu Energy 12oz | $1.92/can | $46.19 for 24 📦 | The Vitamin Shoppe | ❌ SKIP | $2.25 | $1.05 | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
-| ⚡ C4 Energy 16oz | $2.01/can | $24.09 for 12 📦 | Walmart | ❌ SKIP | $2.33 | $1.81 | [Open deal](https://www.walmart.com/browse/food/c4-energy-drinks/976759_976782_9357528_6944733) |
-| ⚡ C4 Energy 12oz | $1.71/can | $20.57 for 12 📦 | Walmart | ❌ SKIP | $1.67 | $1.55 | [Open deal](https://www.walmart.com/browse/food/energy-drinks/976759_976782_9357528_1688487) |
+| ⚡ 1st Phorm Energy 16oz | no offer found |  |  |  | $2.75 | $2.39 |  |
+| ⚡ Alani Nu Energy 12oz | $2.55/can | $30.59 for 12 📦 | GNC | ❌ SKIP | $2.25 | $1.05 | [Open deal](https://www.gnc.com/food-drink/drinks/) |
+| ⚡ C4 Energy 16oz | no offer found |  |  |  | $2.33 | $1.81 |  |
+| ⚡ C4 Energy 12oz | $1.72/can | $20.58 for 12 📦 | Walmart | ❌ SKIP | $1.67 | $1.55 | [Open deal](https://www.walmart.com/ip/6177361684) |
 | ⚡ Reign Total Body Fuel 16oz | no offer found |  |  |  | $2.17 | $2.53 |  |
 | ⚡ Reign Inferno Thermogenic 16oz | no offer found |  |  |  | $2.50 | $3.59 |  |
-| ⚡ RYSE Fuel 16oz | $2.17/can | $26.09 for 12 📦 | The Vitamin Shoppe | ❌ SKIP | $2.51 | $1.92 | [Open deal](https://www.vitaminshoppe.com/c/black-friday-deals/food-drinks/drinks/energy-drinks) |
-| ⚡ Bucked Up Energy 16oz | $2.53/can | $30.34 for 12 📦 | The Vitamin Shoppe | ❌ SKIP | $2.50 | $2.53 | [Open deal](https://www.vitaminshoppe.com/c/black-friday-deals/food-drinks/drinks/energy-drinks) |
-| ⚡ ON Amino Energy Sparkling 12oz | $1.71/can | $20.48 for 12 📦 | Sam's Club | ❌ SKIP | $1.66 | $1.71 | [Open deal](https://www.samsclub.com/ip/Optimum-Nutrition-Essential-Amino-Energy-Electrolytes-Sparkling-Hydration-Drink-Blueberry-Lemonade-12-ct/13567466352) |
+| ⚡ RYSE Fuel 16oz | $1.92/can | $46.19 for 24 📦 | GNC | ❌ SKIP | $2.51 | $1.92 | [Open deal](https://www.gnc.com/energy-drinks/556494.html) |
+| ⚡ Bucked Up Energy 16oz | $2.24/can | $53.69 for 24 📦 | The Vitamin Shoppe | ❌ SKIP | $2.50 | $2.24 | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
+| ⚡ ON Amino Energy Sparkling 12oz | $1.92/can | $46.19 for 24 📦 | The Vitamin Shoppe | ❌ SKIP | $1.66 | $1.71 | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
 | ⚡ ZOA Energy 16oz | no offer found |  |  |  | $2.50 | $2.55 |  |
 | ⚡ ZOA Energy 12oz | no offer found |  |  |  | $2.08 | $2.13 |  |
-| ⚡ Jocko GO Energy 12oz | $2.36/can | $28.32 for 12 📦 | The Vitamin Shoppe | ❌ SKIP | $2.50 | $2.01 | [Open deal](https://www.vitaminshoppe.com/sv/sale/food-drinks/drinks/energy-drinks) |
+| ⚡ Jocko GO Energy 12oz | no offer found |  |  |  | $2.50 | $2.01 |  |
 | ⚡ OxyShred Ultra Energy 12oz | no offer found |  |  |  | $2.50 | $2.55 |  |
-| ⚡ Bloom Sparkling Energy 12oz | $1.80/can | $43.19 for 24 📦 | The Vitamin Shoppe | ❌ SKIP | $1.67 | $1.54 | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/energy-drinks/shop-by-deal/buy-one-get-one-50-off) |
+| ⚡ Bloom Sparkling Energy 12oz | no offer found |  |  |  | $1.67 | $1.54 |  |
 | ⚡ GOAT Fuel 12oz | no offer found |  |  |  | $2.50 |  |  |
 | ⚡ Accelerator Active Energy 12oz | no offer found |  |  |  | $2.08 | $2.24 |  |
 | ⚡ RIOT Energy 16oz | no offer found |  |  |  | $2.99 | $4.47 |  |
 | ⚡ Lucky Energy 16oz | no offer found |  |  |  | $2.33 | $2.21 |  |
 | ⚡ LIFEAID FITAID / FOCUSAID 12oz | no offer found |  |  |  | $2.49 | $1.71 |  |
 | ⚡ NOCCO BCAA Energy 12oz | no offer found |  |  |  | $2.50 | $1.92 |  |
-| ⚡ Kill Cliff Ignite 12oz | $3.05/can | $36.59 for 12 📦 | Walmart | ❌ SKIP | $2.92 | $2.60 | [Open deal](https://www.walmart.com/ip/117510958) |
+| ⚡ Kill Cliff Ignite 12oz | no offer found |  |  |  | $2.92 | $2.60 |  |
 | ⚡ Grizzly Energy 16oz | no offer found |  |  |  | $2.50 | $2.55 |  |
-| 🍫 Built Puff | $1.37/bar | $16.48 for 12 📦 | The Vitamin Shoppe | 🚨 STEAL | $2.50 | $1.37 | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/protein-bars/form/bar-s) |
-| 🍫 Barebells Protein Bar | $1.73/bar | $1.73 for 1 | The Vitamin Shoppe | 🚨 STEAL | $2.50 | $1.73 | [Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/protein-bars/form/bar-s) |
+| 🍫 Built Puff | $2.50/bar | $29.99 for 12 📦 | Walmart | ❌ SKIP | $2.50 | $1.37 | [Open deal](https://www.walmart.com/ip/Built-Bar-Protein-Bar-Gluten-Free-Collagen-Coconut-Marshmallow-Puffs-1-41oz-Bars-12-Count/458981099) |
+| 🍫 Barebells Protein Bar | $2.58/bar | $30.99 for 12 📦 | GNC | ❌ SKIP | $2.50 | $1.73 | [Open deal](https://www.gnc.com/food-drink/bars/) |
 | 🍫 Magic Spoon Protein Pastry | no offer found |  |  |  | $2.44 | $2.13 |  |
 | 🍫 Drumroll Mini Protein Donuts | no offer found |  |  |  | $3.74 | $3.49 |  |
-| 🍫 Prime Bites Protein Brownie | $2.50/brownie | $59.99 for 24 📦 | GNC | 🔥 HOT | $3.33 | $2.50 | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
-| 🍫 Legendary Protein Pastry | $2.47/pastry | $9.87 for 4 | Walmart | 🔥 HOT | $3.48 | $2.45 | [Open deal](https://walmart.com/ip/seort/231926979) |
-| 🍫 Legendary Protein Donuts | $1.87/pack | $7.49 for 4 | Target | 🚨 STEAL | $3.05 | $1.87 | [Open deal](https://www.target.com/p/legendary-foods-gluten-free-and-keto-friendly-protein-donuts-cinnamon-crumble-20g-protein-8-9oz-4ct/-/A-94712220) |
+| 🍫 Prime Bites Protein Brownie | $2.50/brownie | $59.99 for 24 📦 | GNC | 🔥 HOT | $3.33 | $2.50 | [Open deal](https://www.gnc.com/food-drink/bars/) |
+| 🍫 Legendary Protein Pastry | no offer found |  |  |  | $3.48 | $2.45 |  |
+| 🍫 Legendary Protein Donuts | no offer found |  |  |  | $3.05 | $1.87 |  |
 | 🍫 Legendary Popped Protein Chips | no offer found |  |  |  | $3.71 | $3.57 |  |
-| 🍫 Quest Protein Chips | $2.16/bag | $34.49 for 16 | GNC | ❌ SKIP | $2.01 | $1.70 | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
-| 🍫 Quest Protein Bar | $2.19/bar | $52.49 for 24 📦 | GNC | ❌ SKIP | $2.42 | $2.08 | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
-| 🍫 Grenade Carb Killa Bar | $2.92/bar | $34.99 for 12 📦 | GNC | ✅ SOLID | $3.33 | $2.92 | [Open deal](https://www.gnc.com/food-drink/snacks/) |
-| 🍫 FITCRUNCH Bar (16g) | $1.25/bar | $22.48 for 18 📦 | Sam's Club | ✅ SOLID | $1.51 | $1.25 | [Open deal](https://www.samsclub.com/ip/Chef-Robert-Irvine-s-FITCRUNCH-High-Protein-Baked-Bars-Variety-Pack-1-62-oz-18-ct/81771902116) |
+| 🍫 Quest Protein Chips | $2.25/bag | $26.98 for 12 📦 | Walmart | ❌ SKIP | $2.01 | $1.70 | [Open deal](https://www.walmart.com/ip/14406622055) |
+| 🍫 Quest Protein Bar | no offer found |  |  |  | $2.42 | $2.08 |  |
+| 🍫 Grenade Carb Killa Bar | no offer found |  |  |  | $3.33 | $2.92 |  |
+| 🍫 FITCRUNCH Bar (16g) | no offer found |  |  |  | $1.51 | $1.25 |  |
 | 🍫 David Protein Bar (28g) | $2.60/bar | $31.20 for 12 📦 | Walmart | 🔥 HOT | $3.25 | $2.60 | [Open deal](https://www.walmart.com/ip/seort/15166807113) |
 | 🍫 1st Phorm Level-1 Bar | no offer found |  |  |  | $3.00 | $2.55 |  |
-| 🍫 Legendary Protein Sweet Roll | $2.47/roll | $9.87 for 4 | Walmart | 🔥 HOT | $3.25 | $1.75 | [Open deal](https://www.walmart.com/ip/Legendary-Foods-Protein-Sweet-Roll-Sticky-Bun-9-2oz-4ct/16179774957) |
-| 🍫 Barebells Soft Bar (16g) | $2.58/bar | $30.99 for 12 📦 | GNC | ❌ SKIP | $2.83 | $1.94 | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
-| 🍫 MET-Rx Big 100 Bar (30g) | $4.00/bar | $35.99 for 9 | Target | ❌ SKIP | $4.20 | $4.00 | [Open deal](https://www.target.com/p/-/A-83696754) |
+| 🍫 Legendary Protein Sweet Roll | no offer found |  |  |  | $3.25 | $1.75 |  |
+| 🍫 Barebells Soft Bar (16g) | $2.58/bar | $30.99 for 12 📦 | GNC | ❌ SKIP | $2.83 | $1.94 | [Open deal](https://www.gnc.com/food-drink/bars/) |
+| 🍫 MET-Rx Big 100 Bar (30g) | no offer found |  |  |  | $4.20 | $4.00 |  |
 | 🍫 RAW Protein Bar | no offer found |  |  |  | $2.92 | $2.48 |  |
-| 🥤 RAW Protein Shake 12oz | $3.12/bottle | $74.99 for 24 📦 | GNC | 🔥 HOT | $4.17 | $2.66 | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
-| 🥤 GNC AMP Wheybolic 40 Shake 14oz | $2.69/bottle | $64.49 for 24 📦 | GNC | 🔥 HOT | $3.58 | $2.69 | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
-| 🥤 GNC Total Lean Shake 25 14oz | $1.46/bottle | $34.99 for 24 📦 | GNC | 🚨 STEAL | $2.92 | $1.46 | [Open deal](https://www.gnc.com/protein/drinks-snacks/) |
+| 🥤 RAW Protein Shake 12oz | no offer found |  |  |  | $4.17 | $2.66 |  |
+| 🥤 GNC AMP Wheybolic 40 Shake 14oz | no offer found |  |  |  | $3.58 | $2.69 |  |
+| 🥤 GNC Total Lean Shake 25 14oz | $1.46/bottle | $34.99 for 24 📦 | GNC | 🚨 STEAL | $2.92 | $1.46 | [Open deal](https://www.gnc.com/protein-drinks/GNCTotalLeanLeanShake12Pack.html) |
 | 🥤 Isopure Zero Carb RTD 20oz (40g) | no offer found |  |  |  | $5.82 |  |  |
-| 🥤 Isopure Zero Carb RTD 16.9oz (32g) | $3.77/bottle | $90.44 for 24 📦 | The Vitamin Shoppe | 🔥 HOT | $5.21 | $3.77 | [Open deal](https://www.vitaminshoppe.com/p/nature-best-isopure-isopure-rtd-zero-carb-alpine-punch-12-drinks/np-1149) |
-| 🥤 Fairlife Core Power 26g | $3.49/bottle | $41.88 for 12 📦 | Walmart | ❌ SKIP | $3.49 | $3.17 | [Open deal](https://www.walmart.com/ip/seort/538426607) |
-| 🥤 Fairlife Core Power Elite 42g | $5.49/bottle | $5.49 for 1 | Ralphs | ✅ SOLID | $6.66 | $5.49 | [Open deal](https://www.ralphs.com/q/fairlife+core+power) |
-| 🥤 Premier Protein Shake 30g | $2.23/bottle | $26.74 for 12 📦 | Walmart | ✅ SOLID | $2.48 | $2.23 | [Open deal](https://www.walmart.com/browse/health-medicine/premier-protein/976760_1166769_4270807) |
-| 🥤 Muscle Milk Pro Series | $2.25/bottle | $26.98 for 12 📦 | Walmart | ❌ SKIP | $2.25 | $2.25 | [Open deal](https://www.walmart.com/ip/19278515005) |
+| 🥤 Isopure Zero Carb RTD 16.9oz (32g) | $3.77/bottle | $90.44 for 24 📦 | The Vitamin Shoppe | 🔥 HOT | $5.21 | $3.77 | [Open deal](https://www.vitaminshoppe.com/p/nature-best-isopure-isopure-rtd-zero-carb-blue-ras-12-drinks/np-1152) |
+| 🥤 Fairlife Core Power 26g | $3.49/bottle | $41.88 for 12 📦 | Walmart | ❌ SKIP | $3.49 | $3.17 | [Open deal](https://www.walmart.com/ip/131718353) |
+| 🥤 Fairlife Core Power Elite 42g | no offer found |  |  |  | $6.66 | $5.49 |  |
+| 🥤 Premier Protein Shake 30g | no offer found |  |  |  | $2.48 | $2.23 |  |
+| 🥤 Muscle Milk Pro Series | $2.25/bottle | $26.98 for 12 📦 | Walmart | ❌ SKIP | $2.25 | $2.25 | [Open deal](https://www.walmart.com/ip/seort/19278515005) |
 | 🥤 Quest Protein Shake | no offer found |  |  |  | $3.68 | $2.22 |  |
 | 🥤 Oikos Pro Shake | $1.83/bottle | $21.99 for 12 📦 | Walmart | ✅ SOLID | $2.08 | $1.83 | [Open deal](https://www.walmart.com/ip/seort/16113764509) |
 
@@ -119,14 +110,15 @@ tags: [deal-radar]
 3. Expected $16.34 → $1.36/can
 [Open deal](https://www.walmart.com/ip/seort/5066049697)
 
-**🍫 Built Puff @ The Vitamin Shoppe**
-1. Add 1× 12-bar pack ($16.48 each)
-2. Expected $16.48 → $1.37/bar ($0.81/10g protein)
-[Open deal](https://www.vitaminshoppe.com/sv/sale/protein-fitness/drinks-snacks/protein-bars/form/bar-s)
+**🍫 Prime Bites Protein Brownie @ GNC**
+1. Add 2× 12-brownie pack ($39.99 each)
+2. BOGO 50% auto-applies → $59.99
+3. Expected $59.99 → $2.50/brownie ($1.32/10g protein)
+[Open deal](https://www.gnc.com/food-drink/bars/)
 
 **🥤 GNC Total Lean Shake 25 14oz @ GNC**
 1. Add 2× 12-bottle pack ($34.99 each)
 2. BOGO free auto-applies → $34.99
 3. Expected $34.99 → $1.46/bottle ($0.58/10g protein)
-[Open deal](https://www.gnc.com/protein/drinks-snacks/)
+[Open deal](https://www.gnc.com/protein-drinks/GNCTotalLeanLeanShake12Pack.html)
 

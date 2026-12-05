@@ -17,13 +17,6 @@ tags: [deal-radar, product]
 
 Unit: can · Size: 16 oz
 
-## Current offers
-
-| Product | Retailer | Pack | Final $ | $/unit | $/oz | vs ref | Tier | Code | Ends | Link |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 3D Energy 16oz | The Vitamin Shoppe | 1× 12 | $22.69 | $1.89 | $0.12 | 74% | ❌ SKIP |  |  | [Open deal](https://www.vitaminshoppe.com/c/select-drink-cases-buy-online-pick-up-in-store/protein-fitness/drinks-snacks/energy-drinks/brand/3d-energy-drinks) |
-| 3D Energy 16oz | The Vitamin Shoppe | 1× 12 | $26.59 | $2.22 | $0.14 | 87% | ❌ SKIP |  |  | [Open deal](https://www.vitaminshoppe.com/p/3d-energy-raspberry-sorbet-12-drink-s/3de-17306) |
-
 ## Price ledger
 
 | Date | Best $/unit | Tier | Retailer |
